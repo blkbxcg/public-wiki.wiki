@@ -8,6 +8,4 @@
 * Info for Visitors
     * Driving Directions
     * Parking
-* Info for Offsite Staff
-    * [[Whitelist VPN|BLKBX Whitelist VPN]]
 * [[Placeholder Page|Under Construction]]
